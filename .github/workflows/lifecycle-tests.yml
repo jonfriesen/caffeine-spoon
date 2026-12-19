@@ -1,4 +1,5 @@
-name: Hotlap CI
+name: Lua Lifecycle Tests
+run-name: "caffeine-spoon · Lua Lifecycle Tests · #${{ github.run_number }}"
 
 on:
   pull_request:
